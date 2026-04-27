@@ -1,0 +1,22 @@
+AUTH:
+JWT based authentication with role-based access.
+
+RBAC:
+Teacher → upload  
+Principal → approve/reject  
+
+UPLOAD:
+Handled using multer, stored locally.
+
+APPROVAL:
+Content moves from pending → approved/rejected.
+
+SCHEDULING:
+Rotation logic based on duration.
+Current time used to determine active content.
+
+DATABASE:
+Relational schema used with users and content tables.
+
+SCALABILITY:
+Can add Redis caching and queue system.
